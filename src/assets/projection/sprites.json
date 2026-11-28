@@ -1,0 +1,46 @@
+{
+  "wolf": {
+    "width": 384,
+    "height": 288,
+    "columns": 8,
+    "frames": 64,
+    "fps": 24,
+    "anchorX": 189.92805755395682,
+    "anchorY": 255.19424460431657,
+    "bodyWidth": 323.2230215827338,
+    "contentTop": 46
+  },
+  "lion": {
+    "width": 384,
+    "height": 288,
+    "columns": 8,
+    "frames": 28,
+    "fps": 24,
+    "anchorX": 192.0,
+    "anchorY": 253.46762589928056,
+    "bodyWidth": 352.2302158273381,
+    "contentTop": 42
+  },
+  "stag": {
+    "width": 384,
+    "height": 288,
+    "columns": 8,
+    "frames": 24,
+    "fps": 24,
+    "anchorX": 202.0143884892086,
+    "anchorY": 275.9136690647482,
+    "bodyWidth": 231.36690647482015,
+    "contentTop": 18
+  },
+  "dragon": {
+    "width": 384,
+    "height": 288,
+    "columns": 8,
+    "frames": 73,
+    "fps": 24,
+    "anchorX": 194.0,
+    "anchorY": 282.0,
+    "bodyWidth": 223.0,
+    "contentTop": 71
+  }
+}
